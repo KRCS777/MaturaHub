@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="MaturaHub — polska platforma edukacyjna z oficjalnymi arkuszami maturalnymi CKE, rozwiązywaniem zadań online, zasadami oceniania oraz trybem nauki i egzaminacyjnym."
+    />
+    <meta
+      name="keywords"
+      content="matura, arkusze maturalne, CKE, zasady oceniania, Formuła 2023, Formuła 2015, matematyka, język polski, rozwiązywanie arkuszy online"
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <meta property="og:title" content="MaturaHub — Interaktywne arkusze maturalne CKE" />
+    <meta
+      property="og:description"
+      content="Rozwiązuj oficjalne arkusze CKE online w trybie nauki lub egzaminacyjnym, sprawdzaj odpowiedzi według kryteriów CKE i analizuj wyniki."
+    />
+    <meta property="og:type" content="website" />
+    <title>MaturaHub — Oficjalne arkusze maturalne CKE</title>
+
+    <!-- Natychmiastowa inicjalizacja motywu przed renderowaniem stylów (brak migania) -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('maturahub_theme');
+          var theme =
+            saved === 'dark' || saved === 'light'
+              ? saved
+              : window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+                ? 'dark'
+                : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+          document.documentElement.style.colorScheme = theme;
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', theme === 'dark' ? '#111113' : '#ffffff');
+        } catch (e) {}
+      })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles/tokens.css" />
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/components.css" />
+    <link rel="stylesheet" href="styles/pages.css?v=20261214b" />
+  </head>
+  <body>
+    <a class="skip-link" href="#app-main">Przejdź do treści głównej</a>
+
+    <div id="app-header"></div>
+    <main id="app-main" tabindex="-1"></main>
+    <div id="app-footer"></div>
+
+    <script defer src="scripts/data/icons.js"></script>
+    <script defer src="scripts/data/theme.js"></script>
+    <script defer src="scripts/data/subjects.js"></script>
+    <script defer src="scripts/data/examSheets.js"></script>
+    <script defer src="scripts/data/tasks.js"></script>
+    <script defer src="scripts/data/mathValidator.js?v=20261214h"></script>
+    <script defer src="scripts/data/answerKeys.js?v=20261214h"></script>
+    <script defer src="scripts/data/f2023/mat-2026-f2023-podst-maj-a.js"></script>
+    <script defer src="scripts/data/f2023/mat-2026-f2023-podst-maj-b.js"></script>
+    <script defer src="scripts/data/f2023/mat-2026-f2023-rozsz-maj.js"></script>
+    <script defer src="scripts/data/f2023/mat-2026-f2023-podst-probna-03.js"></script>
+    <script defer src="scripts/data/f2023/mat-2025-f2023-podst-maj-b.js"></script>
+    <script defer src="scripts/data/f2023/mat-2025-f2023-rozsz-maj.js"></script>
+    <script defer src="scripts/data/f2023/mat-2024-f2023-podst-maj-a.js"></script>
+    <script defer src="scripts/data/f2023/mat-2024-f2023-podst-maj-b.js"></script>
+    <script defer src="scripts/data/f2023/mat-2024-f2023-rozsz-maj.js"></script>
+    <script defer src="scripts/data/f2023/mat-2024-f2023-podst-probna-12.js"></script>
+    <script defer src="scripts/data/f2023/mat-2024-f2023-rozsz-probna-12.js"></script>
+    <script defer src="scripts/data/f2023/mat-2023-f2023-podst-maj.js"></script>
+    <script defer src="scripts/data/f2023/mat-2023-f2023-rozsz-maj.js"></script>
+    <script defer src="scripts/data/f2023/mat-2023-f2023-podst-probna-12.js"></script>
+    <script defer src="scripts/data/f2023/ang-2023-f2023-podst-maj.js"></script>
+    <script defer src="scripts/data/f2023/ang-2024-f2023-podst-maj-a.js"></script>
+    <script defer src="scripts/data/f2023/ang-2024-f2023-podst-maj-b.js"></script>
+    <script defer src="scripts/data/f2023/ang-2025-f2023-podst-maj-a.js"></script>
+    <script defer src="scripts/data/f2023/ang-2025-f2023-podst-maj-b.js"></script>
+    <script defer src="scripts/data/f2023/ang-2026-f2023-podst-maj-a.js"></script>
+    <script defer src="scripts/data/f2023/ang-2026-f2023-podst-maj-b.js"></script>
+    <script defer src="scripts/data/f2023/pol-2023-f2023-podst-maj-cz1.js"></script>
+    <script defer src="scripts/data/f2023/pol-2023-f2023-podst-maj-cz2.js"></script>
+    <script defer src="scripts/data/f2023/pol-2024-f2023-podst-maj-cz1.js"></script>
+    <script defer src="scripts/data/f2023/pol-2024-f2023-podst-maj-cz2.js"></script>
+    <script defer src="scripts/data/f2023/pol-2025-f2023-podst-maj-cz1.js"></script>
+    <script defer src="scripts/data/f2023/pol-2025-f2023-podst-maj-cz2.js"></script>
+    <script defer src="scripts/data/f2023/pol-2026-f2023-podst-maj-cz1.js"></script>
+    <script defer src="scripts/data/f2023/pol-2026-f2023-podst-maj-cz2.js"></script>
+    <script defer src="scripts/data/examResults.js?v=20261214b"></script>
+    <script defer src="scripts/data/solutions.js"></script>
+    <script defer src="scripts/components/navbar.js"></script>
+    <script defer src="scripts/components/footer.js"></script>
+    <script defer src="scripts/components/sheetsTable.js?v=20261214b"></script>
+    <script defer src="scripts/components/subjectView.js"></script>
+    <script defer src="scripts/components/audioPlayer.js"></script>
+    <script defer src="scripts/pages/homePage.js"></script>
+    <script defer src="scripts/pages/sheetsPage.js"></script>
+    <script defer src="scripts/pages/solutionsPage.js"></script>
+    <script defer src="scripts/pages/examPage.js?v=20261214c"></script>
+    <script defer src="scripts/pages/roadmapPage.js"></script>
+    <script defer src="scripts/pages/aboutPage.js"></script>
+    <script defer src="scripts/router.js"></script>
+    <script defer src="scripts/main.js"></script>
+  </body>
+</html>

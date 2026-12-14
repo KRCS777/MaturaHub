@@ -1,0 +1,120 @@
+/* ==========================================================================
+   MaturaHub — Design Tokens (Light & Dark Mode · Modern Editorial)
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* Powierzchnie */
+  --bg-page: #ffffff;
+  --bg-surface: #ffffff;
+  --bg-subtle: #fafafa;
+  --bg-muted: #f4f4f5;
+  --bg-hover: #f4f4f5;
+  --bg-header: rgba(255, 255, 255, 0.96);
+
+  /* Tekst */
+  --text-primary: #0a0a0a;
+  --text-secondary: #52525b;
+  --text-muted: #71717a;
+  --text-inverse: #ffffff;
+
+  /* Akcenty monochromatyczne */
+  --ink-primary: #0a0a0a;
+  --ink-primary-hover: #27272a;
+
+  /* Statusy merytoryczne i ocena */
+  --status-verified-bg: #f4f4f5;
+  --status-verified-text: #18181b;
+  --status-verified-border: #d4d4d8;
+
+  --status-pending-bg: #fafafa;
+  --status-pending-text: #52525b;
+  --status-pending-border: #e4e4e7;
+
+  --status-correct-bg: #f0fdf4;
+  --status-correct-text: #166534;
+  --status-correct-border: #bbf7d0;
+
+  --status-wrong-bg: #fef2f2;
+  --status-wrong-text: #991b1b;
+  --status-wrong-border: #fecaca;
+
+  --status-review-bg: #fffbeb;
+  --status-review-text: #92400e;
+  --status-review-border: #fde68a;
+
+  /* Linie i obramowania */
+  --border-hairline: #e4e4e7;
+  --border-strong: #d4d4d8;
+  --border-ink: #0a0a0a;
+
+  /* Cienie (minimalne) */
+  --shadow-dropdown: 0 12px 30px rgba(10, 10, 10, 0.08);
+
+  /* Typografia */
+  --font-sans: 'Inter', 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Prostokątna geometria z minimalnym promieniem */
+  --radius-xs: 3px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+
+  /* Siatka i odstępy */
+  --container-max: 1160px;
+  --header-height: 64px;
+
+  /* Przejścia */
+  --transition-fast: 0.14s ease;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Ciemne grafitowe tło i karty */
+  --bg-page: #111113;
+  --bg-surface: #18181b;
+  --bg-subtle: #141417;
+  --bg-muted: #27272a;
+  --bg-hover: #27272a;
+  --bg-header: rgba(17, 17, 19, 0.94);
+
+  /* Jasny tekst o wysokim kontraście */
+  --text-primary: #f4f4f5;
+  --text-secondary: #a1a1aa;
+  --text-muted: #a1a1aa;
+  --text-inverse: #09090b;
+
+  /* Odwrócone przyciski główne */
+  --ink-primary: #f4f4f5;
+  --ink-primary-hover: #e4e4e7;
+
+  /* Statusy merytoryczne i ocena w trybie ciemnym */
+  --status-verified-bg: #27272a;
+  --status-verified-text: #f4f4f5;
+  --status-verified-border: #3f3f46;
+
+  --status-pending-bg: #18181b;
+  --status-pending-text: #a1a1aa;
+  --status-pending-border: #3f3f46;
+
+  --status-correct-bg: #12261a;
+  --status-correct-text: #86efac;
+  --status-correct-border: #166534;
+
+  --status-wrong-bg: #2a1414;
+  --status-wrong-text: #fca5a5;
+  --status-wrong-border: #991b1b;
+
+  --status-review-bg: #271e10;
+  --status-review-text: #fcd34d;
+  --status-review-border: #854d0e;
+
+  /* Czytelne obramowania i separatory */
+  --border-hairline: #27272a;
+  --border-strong: #3f3f46;
+  --border-ink: #f4f4f5;
+
+  --shadow-dropdown: 0 14px 36px rgba(0, 0, 0, 0.45);
+}
